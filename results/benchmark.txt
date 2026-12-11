@@ -1,0 +1,4 @@
+Fractal 1.4.0 · 3456 hourly observations · median of 5 replays
+Fractal.run: 0.277 s
+Fractal.step + required fields: 0.040 s
+Speedup: 6.88×

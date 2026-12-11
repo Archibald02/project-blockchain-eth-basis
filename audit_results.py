@@ -1,0 +1,52 @@
+"""Compare a clean replay with the figures distributed in the repository."""
+import argparse
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from market import read_json
+
+TABLES = (
+    "adaptive_hourly.csv.gz", "adaptive_trades.csv", "calibration.csv", "cash_control.csv",
+    "cost_sensitivity.csv", "expanding_folds.csv", "fractal_bands_hourly.csv.gz",
+    "fractal_bands_trades.csv", "hourly_nav.csv.gz", "opportunity_daily.csv",
+    "opportunity_hourly.csv.gz", "opportunity_trades.csv", "regimes.csv", "scenarios.csv",
+    "static_hourly.csv.gz", "static_trades.csv", "test_metrics.csv",
+)
+
+
+def compare_value(expected, actual, path):
+    if isinstance(expected, dict):
+        if expected.keys() != actual.keys():
+            raise ValueError(f"Keys changed at {path}")
+        for key, value in expected.items():
+            compare_value(value, actual[key], f"{path}.{key}")
+    elif isinstance(expected, list):
+        if len(expected) != len(actual):
+            raise ValueError(f"List length changed at {path}")
+        for index, (left, right) in enumerate(zip(expected, actual, strict=True)):
+            compare_value(left, right, f"{path}[{index}]")
+    elif isinstance(expected, float):
+        np.testing.assert_allclose(actual, expected, rtol=1e-7, atol=1e-8, err_msg=path)
+    elif expected != actual:
+        raise ValueError(f"Value changed at {path}: {expected!r} != {actual!r}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("expected", type=Path)
+    parser.add_argument("replayed", type=Path)
+    args = parser.parse_args()
+    for name in TABLES:
+        expected = pd.read_csv(args.expected / name)
+        replayed = pd.read_csv(args.replayed / name)
+        pd.testing.assert_frame_equal(expected, replayed, check_exact=False, rtol=1e-7, atol=1e-8,
+                                      obj=name)
+    compare_value(read_json(args.expected / "summary.json"),
+                  read_json(args.replayed / "summary.json"), "summary")
+    print(f"Verified {len(TABLES)} tables and the numerical summary")
+
+
+if __name__ == "__main__":
+    main()

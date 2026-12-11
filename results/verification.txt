@@ -1,12 +1,27 @@
-test_archived_funding (verification.HistoricalInputs.test_archived_funding) ... ok
-test_features_are_causal (verification.HistoricalInputs.test_features_are_causal) ... ok
-test_lending_apy_aligns_to_accrual_start (verification.HistoricalInputs.test_lending_apy_aligns_to_accrual_start) ... ok
-test_active_hybrid_redeploys_after_exit (verification.PortfolioAccounting.test_active_hybrid_redeploys_after_exit) ... ok
-test_flat_hybrid_switch_costs_and_interest (verification.PortfolioAccounting.test_flat_hybrid_switch_costs_and_interest) ... ok
-test_lending_benchmark (verification.PortfolioAccounting.test_lending_benchmark) ... ok
-test_static_and_mark_notional (verification.PortfolioAccounting.test_static_and_mark_notional) ... ok
+test_bootstrap_reproducibility_and_constant_spread (verification.AccountingChecks.test_bootstrap_reproducibility_and_constant_spread) ... ok
+test_fee_breakdown_matches_fractal_charges (verification.AccountingChecks.test_fee_breakdown_matches_fractal_charges) ... ok
+test_inactive_hybrid_reconciles_lending_interest_and_costs (verification.AccountingChecks.test_inactive_hybrid_reconciles_lending_interest_and_costs) ... ok
+test_lending_closed_form (verification.AccountingChecks.test_lending_closed_form) ... ok
+test_liquidation_uses_exchange_mark_and_reconciles (verification.AccountingChecks.test_liquidation_uses_exchange_mark_and_reconciles) ... ok
+test_margin_peak_is_measured_before_forced_close (verification.AccountingChecks.test_margin_peak_is_measured_before_forced_close) ... ok
+test_metrics_include_opening_fee_and_measure_actual_elapsed_time (verification.AccountingChecks.test_metrics_include_opening_fee_and_measure_actual_elapsed_time) ... ok
+test_native_fractal_run_agrees_with_fast_recording (verification.AccountingChecks.test_native_fractal_run_agrees_with_fast_recording) ... ok
+test_opportunity_stays_flat_when_alpha_is_below_its_hurdle (verification.AccountingChecks.test_opportunity_stays_flat_when_alpha_is_below_its_hurdle) ... ok
+test_opportunity_trades_when_hurdle_is_exceeded (verification.AccountingChecks.test_opportunity_trades_when_hurdle_is_exceeded) ... ok
+test_parameter_checks (verification.AccountingChecks.test_parameter_checks) ... ok
+test_redeployment_after_exit (verification.AccountingChecks.test_redeployment_after_exit) ... ok
+test_static_funding_uses_exchange_mark_and_pretrade_position (verification.AccountingChecks.test_static_funding_uses_exchange_mark_and_pretrade_position) ... ok
+test_delayed_execution_preserves_information_timestamp (verification.DatasetChecks.test_delayed_execution_preserves_information_timestamp) ... ok
+test_frozen_input_hashes (verification.DatasetChecks.test_frozen_input_hashes) ... ok
+test_funding_calendar_matches_snapshot (verification.DatasetChecks.test_funding_calendar_matches_snapshot) ... ok
+test_funding_signal_ignores_current_and_future_prices (verification.DatasetChecks.test_funding_signal_ignores_current_and_future_prices) ... ok
+test_historical_hurdle_is_not_crossed (verification.DatasetChecks.test_historical_hurdle_is_not_crossed) ... ok
+test_hourly_index_validation (verification.DatasetChecks.test_hourly_index_validation) ... ok
+test_lending_uses_rate_known_at_interval_start (verification.DatasetChecks.test_lending_uses_rate_known_at_interval_start) ... ok
+test_stale_lending_rate_rejected (verification.DatasetChecks.test_stale_lending_rate_rejected) ... ok
+test_volatility_ignores_target_day_price (verification.DatasetChecks.test_volatility_ignores_target_day_price) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.182s
+Ran 22 tests in 0.319s
 
 OK

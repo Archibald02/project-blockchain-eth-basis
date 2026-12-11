@@ -3,6 +3,7 @@
   "calibration_end": "2026-06-30 23:00:00+00:00",
   "test_start": "2026-07-01 00:00:00+00:00",
   "test_end": "2026-11-21 23:00:00+00:00",
+  "test_hours": 3456,
   "lookback_days": 14,
   "entry_annual_carry": 0.04,
   "exit_annual_carry": 0.0,
@@ -10,12 +11,32 @@
   "calibration_vol_p80": 0.7757378149382741,
   "test_funding_observations": 432,
   "test_funding_negative": 57,
+  "market_input_hours": 8544,
+  "maximum_aave_snapshot_age_hours": 24.98032666666667,
   "test_underlying_spot_return": 0.06933206106870227,
   "test_aave_apy_mean": 0.03907899273726852,
+  "max_reconciliation_error": 2.1464074961841106e-10,
+  "opportunity_trade_days_passed": 0,
+  "opportunity_max_annual_funding_on_capital": 0.03338944392857143,
+  "opportunity_min_annual_hurdle": 0.05537863333333333,
   "paired_active_minus_static_ci95_annualized": [
     -0.03149694216419222,
     -0.008580814655177673
   ],
+  "paired_bootstrap_intervals_annualized": {
+    "3": [
+      -0.03123054345656824,
+      -0.006860819933322966
+    ],
+    "7": [
+      -0.03149694216419222,
+      -0.008580814655177673
+    ],
+    "14": [
+      -0.029213764013850462,
+      -0.008666118077740039
+    ]
+  },
   "upstream_BTC_start": "2024-01-01 00:00:00+00:00",
   "upstream_BTC_end": "2024-02-15 17:00:00+00:00",
   "upstream_BTC_pnl_vs_1m": 26647.961615021573
