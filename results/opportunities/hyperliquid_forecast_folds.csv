@@ -1,0 +1,6 @@
+fold_start,train_matured_events,last_train_outcome,forecast,training_excess_mean14,training_excess_ewma7,training_excess_conservative14,test_candidates,test_approved
+2026-07-01 00:00:00+00:00,0,,mean14,0,0,0,31,0
+2026-08-01 00:00:00+00:00,2,2026-07-31 01:00:00+00:00,mean14,0,0,0,31,0
+2026-09-01 00:00:00+00:00,33,2026-08-31 01:00:00+00:00,ewma7,0,0,0,30,0
+2026-10-01 00:00:00+00:00,63,2026-09-30 01:00:00+00:00,ewma7,0,0,0,31,0
+2026-11-01 00:00:00+00:00,94,2026-10-31 01:00:00+00:00,ewma7,0,0,0,10,0

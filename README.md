@@ -95,3 +95,21 @@ python whitepaper.py --results replay --output replay/Project_Blockchain_Novikov
 ```
 
 Ноябрьские цены и funding взяты из Binance Vision. Декабрьские цены — из ежедневных архивов Binance Vision, funding — с публичного Binance Futures API с границами окна. CoinGecko отдаёт дневные ETH/USD и BTC/USD. Для уже сохранённой истории ETH при совпадении дат использованы исходные точки, чтобы не пересматривать прогрев. Ставки Aave — DeFiLlama, с отдельной сверкой по архивным вызовам Base. Скрипты `extension_inputs.py` и `aave_index.py` нужны при повторном сборе публичных входов. Обычный пересчёт использует сохранённые копии. Часовой график риска и временные ряды для графиков включены в `results/extension`.
+
+## Пропущенные входы, прогнозы и Hyperliquid
+
+[Трёхстраничное дополнение](Blockchain_Funding_Study_Novikov_Artur.pdf) разбирает ETH за 1 июля – 10 декабря 2026 года. Оно сохраняет пятистраничный формат основного отчёта.
+
+- **438 входов на каждой площадке.** На всех 7-, 14- и 30-дневных окнах завершённая позиция с переходом из Aave и обратно уступила пассивному начислению. Лучший 30-дневный результат относительно Aave составил −26,00 USDT на Binance и −1,57 на Hyperliquid. Окна пересекаются, поэтому это диагностика отдельных входов.
+- **Прогнозы.** EWMA с семидневным полураспадом дала минимальную MAE по funding на 30 дней среди трёх проверенных вариантов на обеих площадках. Все варианты и помесячный выбор дали ноль входов. Помесячная калибровка использует только уже закрытые окна. Отдельная проверка с запретом пересекающихся позиций хранится в `*_forecast_portfolio.csv`.
+- **Финансирование шорта.** При увеличении доли спота с 30 до 45 % чистый PnL статической пары на Binance вырос с 69,25 до 103,88 USDT, а при 60 % произошла ликвидация и PnL снизился до −428,50. Гибрид V1 с 60 % пережил тот же отрезок благодаря правилу выхода по плечу.
+- **Hyperliquid.** Сопоставимое окно содержит 3 912 часов. Статический хедж UETH/USDC и ETH-perp дал +208,07 USDT-эквивалента против +169,05 у Aave. В межплощадочном сравнении часовые торговые цены служат прокси для mark и базы funding, комиссии и проскальзывание заданы одинаковыми. Для Binance контроль с реальной mark price сохранён отдельно. Это исследование на общих допущениях, без оценки глубины UETH/USDC и межсетевого исполнения.
+
+Датасет `data/opportunities/hyperliquid_eth.csv.gz` подготовлен из [Hyperliquid Info API](https://hyperliquid.gitbook.io/Hyperliquid-docs/for-developers/api/info-endpoint). Запросы и хеши сырых ответов записаны в `hyperliquid_manifest.json`. Модель использует паритет USDT/USDC. Исторические oracle и mark Hyperliquid в этом наборе отсутствуют.
+
+```bash
+python opportunities.py --output replay/opportunities
+python opportunity_charts.py --output replay/opportunities
+python audit_results.py results replay --extended --opportunities
+python opportunity_report.py --results replay/opportunities
+```

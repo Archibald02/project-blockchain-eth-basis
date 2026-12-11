@@ -1,0 +1,5 @@
+forecast,holding_days,nonoverlapping_trades,positive_trades,sum_excess_at_constant_principal
+mean14,30,0,0,0
+ewma7,30,0,0,0
+conservative14,30,0,0,0
+selected,30,0,0,0

@@ -1,0 +1,454 @@
+{
+  "endpoint": "https://api.hyperliquid.xyz/info",
+  "spot": {
+    "market": "@151",
+    "base": "UETH",
+    "quote": "USDC"
+  },
+  "perpetual": "ETH",
+  "start": "2026-06-16 00:00:00+00:00",
+  "end": "2026-12-10 23:00:00+00:00",
+  "missing_observations": {
+    "spot_open": 0,
+    "perp_open": 0,
+    "funding": 0
+  },
+  "requests": [
+    {
+      "query": {
+        "type": "spotMeta"
+      },
+      "sha256": "9914ea552d6ce3a481fc85532f9acedc9b6f45bfacc5bd4e898aa79dd40356eb"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1781568000000,
+          "endTime": 1782777599999
+        }
+      },
+      "sha256": "6365c13351163e481aa35ee41f7ec01d94a317e90466da6f0a78ccd3ed0dc413"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1781568000000,
+          "endTime": 1782777599999
+        }
+      },
+      "sha256": "6863df01b70b628818fa3e158df4b343a7d1f2b11e9bee91b92785ff6d0b28ad"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1781568000000,
+        "endTime": 1782777599999
+      },
+      "sha256": "a8b7d1a8e30565f8d84352501374e1b0ef391c506add0f5a6e5a5e2fa1e8ea41"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1782777600000,
+          "endTime": 1783987199999
+        }
+      },
+      "sha256": "6562c32d8b4c781f99312bca5349188e2701f49b0aad1e5a9f809b5c516b3b61"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1782777600000,
+          "endTime": 1783987199999
+        }
+      },
+      "sha256": "4107f97a1c66457fd3c19f048e6005bfa7d335f1d8707dfe8fe9c7028fd66ddd"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1782777600000,
+        "endTime": 1783987199999
+      },
+      "sha256": "18e0db40957cbfa8d16c2cda1a9050daa5e1facfb77a27f7b4605a6fa0c25d3c"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1783987200000,
+          "endTime": 1785196799999
+        }
+      },
+      "sha256": "e16c800bcd9c559a69320f8a5807caab9f88ccded57e965ce74c7661de8e0759"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1783987200000,
+          "endTime": 1785196799999
+        }
+      },
+      "sha256": "728e78224e320ea711d82183efbab0b4eeacb544b7f85820f19628cd454eb00d"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1783987200000,
+        "endTime": 1785196799999
+      },
+      "sha256": "6d6e3bb5d7f62f0440c51e31b81130a9df4962ef0480428f3989d1a6c12ab9be"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1785196800000,
+          "endTime": 1786406399999
+        }
+      },
+      "sha256": "49dde1dc3ec3c81dcccd72e49e2730b0e91c8c430df20fd90dcf79a443a84b95"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1785196800000,
+          "endTime": 1786406399999
+        }
+      },
+      "sha256": "1ea4b374894a52360ebb9ca3a9fcc67c02d0f6dc6f9ea6b047cea84cd1f01b7c"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1785196800000,
+        "endTime": 1786406399999
+      },
+      "sha256": "25679cb8ce78b5707f1a1af90d23f29852e72060d5bf9d0599ca602f114dd5a1"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1786406400000,
+          "endTime": 1787615999999
+        }
+      },
+      "sha256": "9eae5560bd59ca4fbd874c39cb1619261ccf7a4efc7520c85783f17ad276517b"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1786406400000,
+          "endTime": 1787615999999
+        }
+      },
+      "sha256": "6001700d240ac183dd722b3de0477112a0090f7b455d4efcc8c2e634e6611dd0"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1786406400000,
+        "endTime": 1787615999999
+      },
+      "sha256": "29d5d4cee41d865ec20494f2c161e7ad8a1b475e8cc75b0e3cbb64358e42f455"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1787616000000,
+          "endTime": 1788825599999
+        }
+      },
+      "sha256": "28bc420ab1399054cc5904452e29eb278827521303fb7d1236804d90b5f4734a"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1787616000000,
+          "endTime": 1788825599999
+        }
+      },
+      "sha256": "b0cad55b0d08cafceac0a1ed051372400ad1ebcae1b1717167e9f60312f820b8"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1787616000000,
+        "endTime": 1788825599999
+      },
+      "sha256": "18d62f19f988f9c3cda0f75168468d26e925dcb615dde86f51b5b10720553145"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1788825600000,
+          "endTime": 1790035199999
+        }
+      },
+      "sha256": "1179396553e1afc5e40e163ac02f96443624a6ae5c92d0b10c2fa6c619cb823a"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1788825600000,
+          "endTime": 1790035199999
+        }
+      },
+      "sha256": "74e8d9aab4bb71fa3a587e3a76e1abd63e75ff14294ddcd600f7cfbab6c2b4ce"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1788825600000,
+        "endTime": 1790035199999
+      },
+      "sha256": "0ce5b512ef47101f086114051fda273099e466df829089d075d9b150c15a8865"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1790035200000,
+          "endTime": 1791244799999
+        }
+      },
+      "sha256": "40ec4f3d6358da76a57d760b4b9fd7bfe2a44f8951f0c9c5cf948d0a8683d571"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1790035200000,
+          "endTime": 1791244799999
+        }
+      },
+      "sha256": "5706028492553644ac1f905186835b58c6da905d84bba12c66ad418f3bb177ed"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1790035200000,
+        "endTime": 1791244799999
+      },
+      "sha256": "ed3bf1846d85ae0b0256c5e7fdf2f6702743aa0ab271e53cd63ab650bd497ffd"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1791244800000,
+          "endTime": 1792454399999
+        }
+      },
+      "sha256": "7bed2d8bf32dcadaa731db688fcf4512aa98d747d310db5d9692cd6599642eef"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1791244800000,
+          "endTime": 1792454399999
+        }
+      },
+      "sha256": "53b24d3aa8caad608bd5ce5de81d49a81f9ea97b881c6a9a1591feb18830bcc5"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1791244800000,
+        "endTime": 1792454399999
+      },
+      "sha256": "76b1b5c6d248f58bc50b11529b425142a75d6cbd595dcd1b3a1d6a83a16a87a3"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1792454400000,
+          "endTime": 1793663999999
+        }
+      },
+      "sha256": "9b9df6e1e43234d49356f783cc162b944a7ed2d957fcb79148ec5fabaa23fc2f"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1792454400000,
+          "endTime": 1793663999999
+        }
+      },
+      "sha256": "2d5b7c73a1d7b339dddaae26d153280f2ff6d9e3424f87061d7234ba1cdd7c5e"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1792454400000,
+        "endTime": 1793663999999
+      },
+      "sha256": "ab8a106e31b6194c6990df42cfe1be44bd511e51e76859c1e8af5ad83acfa2ed"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1793664000000,
+          "endTime": 1794873599999
+        }
+      },
+      "sha256": "98f65a6ffd62453d1024704a8044a332539eb21e92598f0dba300ca8830a645a"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1793664000000,
+          "endTime": 1794873599999
+        }
+      },
+      "sha256": "444b293006094121b9177d5c4a6f92409076572265747ddb3c1e960bff3a3099"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1793664000000,
+        "endTime": 1794873599999
+      },
+      "sha256": "214f39227cae027e4b9bfceec8b7a915976d098584b738c3690aa1a4274eb2e3"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1794873600000,
+          "endTime": 1796083199999
+        }
+      },
+      "sha256": "1c335207fc73d061015051944ba3555ac49c810b1467e5e9f8234fe9c5e2cd3b"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1794873600000,
+          "endTime": 1796083199999
+        }
+      },
+      "sha256": "43f36a5fcf161de03f26d2fca4fcf5bbe67d5ba1b1c2cec8589a25e7187a8bad"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1794873600000,
+        "endTime": 1796083199999
+      },
+      "sha256": "91ec0bb3cf6cee04566feb0b94cd0983319924492652be1b6396ccc6ea8cdad6"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "@151",
+          "interval": "1h",
+          "startTime": 1796083200000,
+          "endTime": 1796947199999
+        }
+      },
+      "sha256": "57385aa2a6bf85e368b24c8700222bb2b03b31a6f204b994baf49be99e9769a8"
+    },
+    {
+      "query": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1796083200000,
+          "endTime": 1796947199999
+        }
+      },
+      "sha256": "0c90ccefd08056a436b531473bf0c0c75a58970774d8eb92a42cc149fd91136a"
+    },
+    {
+      "query": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 1796083200000,
+        "endTime": 1796947199999
+      },
+      "sha256": "1fba2914f889fef2f48749a9a8a2c2c60ad68d158b72f8dbefb2127f1ff28384"
+    }
+  ],
+  "scope": "The close/open feed is trade prices. No independent hourly oracle or mark is in this extract."
+}

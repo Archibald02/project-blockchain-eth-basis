@@ -1,0 +1,16 @@
+{
+  "evaluation_start": "2026-07-01 00:00:00+00:00",
+  "market_end": "2026-12-10 23:00:00+00:00",
+  "event_labels_overlap": true,
+  "primary_decision_holding_days": 30,
+  "venue_start": "2026-07-01 00:00:00+00:00",
+  "venue_end": "2026-12-10 23:00:00+00:00",
+  "venue_hours": 3912,
+  "hyperliquid_funding_frequency": "hourly",
+  "risk_price_proxy": "perp trade open on both venues; Binance native mark reported separately",
+  "common_fees": {
+    "spot": 0.001,
+    "perpetual": 0.0005,
+    "slippage_each_leg": 0.0001
+  }
+}
