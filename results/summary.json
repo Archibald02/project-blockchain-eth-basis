@@ -1,0 +1,22 @@
+{
+  "calibration_start": "2025-12-22 00:00:00+00:00",
+  "calibration_end": "2026-06-30 23:00:00+00:00",
+  "test_start": "2026-07-01 00:00:00+00:00",
+  "test_end": "2026-11-21 23:00:00+00:00",
+  "lookback_days": 14,
+  "entry_annual_carry": 0.04,
+  "exit_annual_carry": 0.0,
+  "vol_limit": 0.7757378149382741,
+  "calibration_vol_p80": 0.7757378149382741,
+  "test_funding_observations": 432,
+  "test_funding_negative": 57,
+  "test_underlying_spot_return": 0.06933206106870227,
+  "test_aave_apy_mean": 0.03907899273726852,
+  "paired_active_minus_static_ci95_annualized": [
+    -0.03149694216419222,
+    -0.008580814655177673
+  ],
+  "upstream_BTC_start": "2024-01-01 00:00:00+00:00",
+  "upstream_BTC_end": "2024-02-15 17:00:00+00:00",
+  "upstream_BTC_pnl_vs_1m": 26647.961615021573
+}

@@ -1,0 +1,12 @@
+test_archived_funding (verification.HistoricalInputs.test_archived_funding) ... ok
+test_features_are_causal (verification.HistoricalInputs.test_features_are_causal) ... ok
+test_lending_apy_aligns_to_accrual_start (verification.HistoricalInputs.test_lending_apy_aligns_to_accrual_start) ... ok
+test_active_hybrid_redeploys_after_exit (verification.PortfolioAccounting.test_active_hybrid_redeploys_after_exit) ... ok
+test_flat_hybrid_switch_costs_and_interest (verification.PortfolioAccounting.test_flat_hybrid_switch_costs_and_interest) ... ok
+test_lending_benchmark (verification.PortfolioAccounting.test_lending_benchmark) ... ok
+test_static_and_mark_notional (verification.PortfolioAccounting.test_static_and_mark_notional) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.182s
+
+OK

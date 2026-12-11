@@ -1,0 +1,2 @@
+net_pnl,total_return,annual_return,sharpe,max_drawdown,strategy,funding,basis_pnl,turnover,commissions,slippage,gas,transfer_cost,interest,lending_switches,trade_legs,exposure,peak_leverage,liquidations,margin_exits
+27.18417485527607,0.002718417485527702,0.006906818497404821,2.3739744741084956,0.0018827547447572979,Adaptive + cash,58.16484564544196,0.12113023815755486,3.658511051457139,27.44328997686678,3.6585110514571393,0.0,0.0,0.0,0,8,0.8055555555555556,1.523244697804327,0,0
