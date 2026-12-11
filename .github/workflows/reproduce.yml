@@ -15,9 +15,11 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt
       - run: python -m pip check
-      - run: python -m unittest -v verification
+      - run: python -m unittest -v verification test_extension upstream_proposal.test_binance_vision
       - run: python backtest.py --output replay --verify-native
-      - run: python audit_results.py results replay
+      - run: python extension.py --output replay/extension
+      - run: python extension_charts.py --output replay/extension
+      - run: python audit_results.py results replay --extended
       - name: Rebuild the whitepaper
         run: |
           sudo apt-get update -qq

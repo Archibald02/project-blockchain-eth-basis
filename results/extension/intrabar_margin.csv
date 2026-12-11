@@ -1,0 +1,9 @@
+symbol,strategy,held_hours,minimum_margin_ratio,breached_hours
+ETHUSDT,Adaptive,73,1.0428950153373167,0
+ETHUSDT,Static,456,1.0315542882865163,0
+ETHUSDT,Fractal bands,456,1.0315542882865163,0
+ETHUSDT,Opportunity,0,,0
+BTCUSDT,Adaptive,337,1.0736297842406135,0
+BTCUSDT,Static,456,1.073902577496408,0
+BTCUSDT,Fractal bands,456,1.073902577496408,0
+BTCUSDT,Opportunity,0,,0

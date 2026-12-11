@@ -1,0 +1,150 @@
+{
+  "chain": "Base",
+  "chain_id": 8453,
+  "pool": "0xA238Dd80C259a72e81d7e4664a9801593F98d1c5",
+  "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "rpc": "https://base-rpc.publicnode.com",
+  "block_time_source": "https://coins.llama.fi/block/base",
+  "snapshots": [
+    {
+      "requested_timestamp": "2026-11-22 00:00:00+00:00",
+      "block": 60576126,
+      "block_timestamp": "2026-11-22 00:00:00+00:00",
+      "block_hash": "0x9d787760ba3319bc09683fc891cd6c776a1c676649b2bf8fbb27d66344c31a62",
+      "normalized_income_ray": "1155309255314178076061754296"
+    },
+    {
+      "requested_timestamp": "2026-11-23 00:00:00+00:00",
+      "block": 61008126,
+      "block_timestamp": "2026-11-23 00:00:00+00:00",
+      "block_hash": "0xf63a5f7ab7cd4e9870c4e6cc964bf630faf8fbffd55781d7ba597d9a4b4e155f",
+      "normalized_income_ray": "1155463313753247697907668002"
+    },
+    {
+      "requested_timestamp": "2026-11-24 00:00:00+00:00",
+      "block": 61440126,
+      "block_timestamp": "2026-11-24 00:00:00+00:00",
+      "block_hash": "0x93411719d7ee0cf3be2830972ca361c14fac1a68bfd791c669adf6157f3d1ed2",
+      "normalized_income_ray": "1155607080588080663490676927"
+    },
+    {
+      "requested_timestamp": "2026-11-25 00:00:00+00:00",
+      "block": 61872126,
+      "block_timestamp": "2026-11-25 00:00:00+00:00",
+      "block_hash": "0xa04c5bfcfb15e1207736f1b19fd784f5306e840cc5d88d92441189d5aa2d781b",
+      "normalized_income_ray": "1155754142211738966435390828"
+    },
+    {
+      "requested_timestamp": "2026-11-26 00:00:00+00:00",
+      "block": 62304126,
+      "block_timestamp": "2026-11-26 00:00:00+00:00",
+      "block_hash": "0x9c2e556902e68a32bf69184b63c2b148cb065ac09f956f97168ee715764e5d9c",
+      "normalized_income_ray": "1155888250367356971056278135"
+    },
+    {
+      "requested_timestamp": "2026-11-27 00:00:00+00:00",
+      "block": 62736126,
+      "block_timestamp": "2026-11-27 00:00:00+00:00",
+      "block_hash": "0x8f2777115aea19483aedbbb6c5750fa04c6a9b13ae1c6e526a0227e620f275d1",
+      "normalized_income_ray": "1156026868541321406433260468"
+    },
+    {
+      "requested_timestamp": "2026-11-28 00:00:00+00:00",
+      "block": 63168126,
+      "block_timestamp": "2026-11-28 00:00:00+00:00",
+      "block_hash": "0xfc050c8e1a9931c9696cf71d777e9a9f77510c970bf28e4ecb620e8bbb7cf9f0",
+      "normalized_income_ray": "1156162036619222682120079299"
+    },
+    {
+      "requested_timestamp": "2026-11-29 00:00:00+00:00",
+      "block": 63600126,
+      "block_timestamp": "2026-11-29 00:00:00+00:00",
+      "block_hash": "0xee7da144a62505125749a629109baa619869204df96b2707cd861ed53fa6d5e5",
+      "normalized_income_ray": "1156292800688408299856575482"
+    },
+    {
+      "requested_timestamp": "2026-11-30 00:00:00+00:00",
+      "block": 64032126,
+      "block_timestamp": "2026-11-30 00:00:00+00:00",
+      "block_hash": "0x2a83d00ab6ce5a2ea310a49e716d86635a2a6bfbfaf6395134e900725831f447",
+      "normalized_income_ray": "1156424600728229172553791968"
+    },
+    {
+      "requested_timestamp": "2026-12-01 00:00:00+00:00",
+      "block": 64464126,
+      "block_timestamp": "2026-12-01 00:00:00+00:00",
+      "block_hash": "0x6baecd6ab708602eacfd49318e076f847324ee97464f8521a56cc2a8b17b2790",
+      "normalized_income_ray": "1156556641829272005487209710"
+    },
+    {
+      "requested_timestamp": "2026-12-02 00:00:00+00:00",
+      "block": 64896126,
+      "block_timestamp": "2026-12-02 00:00:00+00:00",
+      "block_hash": "0xc24c4b18f5356ce8e76374479fc98e4e9c28939cdbfbee0805d10a6ba8067518",
+      "normalized_income_ray": "1156698966139615750824731848"
+    },
+    {
+      "requested_timestamp": "2026-12-03 00:00:00+00:00",
+      "block": 65328126,
+      "block_timestamp": "2026-12-03 00:00:00+00:00",
+      "block_hash": "0xab142944ccbc2ac4bc30fe14e4c5d7c9e22e3c4bbf51ed8aed95bfb109981a30",
+      "normalized_income_ray": "1156840610834018641864518247"
+    },
+    {
+      "requested_timestamp": "2026-12-04 00:00:00+00:00",
+      "block": 65760126,
+      "block_timestamp": "2026-12-04 00:00:00+00:00",
+      "block_hash": "0x6d28a13bd324ae7465e4d680745ace8f97817f2f716f57c08cc4c1eb65764d11",
+      "normalized_income_ray": "1156973519305337002670590478"
+    },
+    {
+      "requested_timestamp": "2026-12-05 00:00:00+00:00",
+      "block": 66192126,
+      "block_timestamp": "2026-12-05 00:00:00+00:00",
+      "block_hash": "0xf02d45d7cec80be28fcd3fb24b72dd68b7e85b7c1204e0b054e8c150320f8466",
+      "normalized_income_ray": "1157100153575662834119631694"
+    },
+    {
+      "requested_timestamp": "2026-12-06 00:00:00+00:00",
+      "block": 66624126,
+      "block_timestamp": "2026-12-06 00:00:00+00:00",
+      "block_hash": "0x3ad47ee13cf5a1640385edef5206be2f5c0a9a37222018c42911a97201c9dc47",
+      "normalized_income_ray": "1157200000967196217015146913"
+    },
+    {
+      "requested_timestamp": "2026-12-07 00:00:00+00:00",
+      "block": 67056126,
+      "block_timestamp": "2026-12-07 00:00:00+00:00",
+      "block_hash": "0x1900329640585137ea00297f0225659b0c6638755ecb56e969cb3138391dada8",
+      "normalized_income_ray": "1157294164102360278613133238"
+    },
+    {
+      "requested_timestamp": "2026-12-08 00:00:00+00:00",
+      "block": 67488126,
+      "block_timestamp": "2026-12-08 00:00:00+00:00",
+      "block_hash": "0x525129eb08aa8ef0ee56c33e74c24c29ed3f3fa1afae6e9593c31f60301b7652",
+      "normalized_income_ray": "1157392741982032705124217984"
+    },
+    {
+      "requested_timestamp": "2026-12-09 00:00:00+00:00",
+      "block": 67920126,
+      "block_timestamp": "2026-12-09 00:00:00+00:00",
+      "block_hash": "0xb0b48e150c78585a8dcc6413bcf5b9be563579116aa9c4d5856098c8ed060f24",
+      "normalized_income_ray": "1157494554591936205648125012"
+    },
+    {
+      "requested_timestamp": "2026-12-10 00:00:00+00:00",
+      "block": 68352126,
+      "block_timestamp": "2026-12-10 00:00:00+00:00",
+      "block_hash": "0xa006bae73694b6410a711af5c50bf2e243028fa4b404d5ad17c9af57fc760e26",
+      "normalized_income_ray": "1157596337015147076993226311"
+    },
+    {
+      "requested_timestamp": "2026-12-10 23:00:00+00:00",
+      "block": 68766126,
+      "block_timestamp": "2026-12-10 23:00:00+00:00",
+      "block_hash": "0x8a2203e62a14cca33be601407901800f71c10e668ab3a4a53b1377579d7cc210",
+      "normalized_income_ray": "1157693889343199511484581908"
+    }
+  ]
+}

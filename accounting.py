@@ -39,12 +39,13 @@ def performance(nav: pd.Series, initial: float) -> dict:
     }
 
 
-def record_pair(strategy, observations):
+def record_pair(strategy, observations, *, extended=False):
     """Use Fractal.step directly and collect only the fields the study consumes."""
     spot = strategy.get_entity("SPOT")
     hedge = strategy.get_entity("HEDGE")
     lending = strategy.get_entity("LENDING")
     records = []
+    margin_records = []
     for item in observations:
         strategy.step(item)
         records.append((
@@ -53,11 +54,18 @@ def record_pair(strategy, observations):
             hedge.mark_leverage, hedge.pre_trade_leverage,
             hedge.liquidation_adjustment, hedge.liquidated,
         ))
+        if extended:
+            margin_records.append((hedge.internal_state.collateral, hedge.internal_state.entry_price,
+                                   bool(getattr(strategy, "in_transit", False))))
     states = pd.DataFrame(records, index=[item.timestamp for item in observations], columns=[
         "nav", "spot_eth", "perp_eth", "lending", "leverage_after",
         "leverage_before", "liquidation_adjustment", "liquidated",
     ])
     states.index.name = "timestamp"
+    if extended:
+        states[["perp_collateral", "perp_entry", "in_transit"]] = pd.DataFrame(
+            margin_records, index=states.index,
+        )
     trades = pd.DataFrame(
         [asdict(row) for row in strategy.execution_ledger.records], columns=TRADE_COLUMNS,
     )
@@ -65,10 +73,14 @@ def record_pair(strategy, observations):
 
 
 def run_pair(frame, observations, params: CarryParams | None = None,
-             name="Adaptive", *, verify_native=False):
+             name="Adaptive", *, verify_native=False, strategy_factory=None, extended=False):
     initial = params.initial if params else INITIAL
     strategy = reference_strategy() if params is None else CarryStrategy(params=params)
-    states, trades = record_pair(strategy, observations)
+    if strategy_factory is not None:
+        if verify_native:
+            raise ValueError("Native replay requires the standard registered strategy")
+        strategy = strategy_factory()
+    states, trades = record_pair(strategy, observations, extended=extended)
     if not states.index.equals(frame.index):
         raise ValueError("The simulation and market hours differ")
 

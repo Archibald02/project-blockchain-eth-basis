@@ -1,0 +1,42 @@
+{
+  "start": "2026-11-22 00:00:00+00:00",
+  "end": "2026-12-10 23:00:00+00:00",
+  "frozen_v2": {
+    "mode": "opportunity",
+    "entry": 0.0,
+    "exit_spread": 0.015,
+    "vol_limit": 0.95,
+    "stop_leverage": 4.0,
+    "cost_multiple": 1.0,
+    "lend_idle": true,
+    "initial": 10000.0,
+    "spot_share": 0.45,
+    "transfer_multiple": 1.0,
+    "expected_holding_days": 30
+  },
+  "aave_onchain_pnl": 16.636527330227928,
+  "aave_snapshots": 20,
+  "aave_onchain_minus_model": 0.12215504658417586,
+  "markets": {
+    "ETHUSDT": {
+      "days": 19,
+      "hours": 456,
+      "funding_events": 57,
+      "v2_trade_legs": 0,
+      "v2_vs_aave_pnl": -4.0041036951970455,
+      "eligible_entries_at_initial_equity": 0,
+      "minimum_forecast_shortfall": 0.08139399034391534,
+      "passive_aave_model_pnl": 16.514372283643752
+    },
+    "BTCUSDT": {
+      "days": 19,
+      "hours": 456,
+      "funding_events": 57,
+      "v2_trade_legs": 0,
+      "v2_vs_aave_pnl": -4.0041036951970455,
+      "eligible_entries_at_initial_equity": 0,
+      "minimum_forecast_shortfall": 0.0726970832010582,
+      "passive_aave_model_pnl": 16.514372283643752
+    }
+  }
+}

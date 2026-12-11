@@ -1,0 +1,14 @@
+{
+  "frozen_at": "2026-12-11",
+  "strategy_reference_commit": "ce6832a820b9987f664f8776b2c2eb0b8d0bf7ca",
+  "prior_test_end_utc": "2026-11-21T23:00:00Z",
+  "new_start_utc": "2026-11-22T00:00:00Z",
+  "target_end_utc": "2026-12-10T23:00:00Z",
+  "coverage_rule": "Use the longest contiguous prefix of complete UTC days, starting on 22 November, jointly covered by ETH, BTC, funding, CoinGecko and Aave. End depends only on feed coverage. No returns from prior intervals enter the new score.",
+  "rules": {"initial_usdt": 10000, "spot_share": 0.45, "funding_days": 14, "volatility_days": 14, "holding_cost_days": 30, "vol_limit": 0.95, "entry_buffer": 0, "exit_spread": 0.015, "review_hour_utc": 1, "stop_leverage": 4, "maintenance_margin_rate": 0.05, "spot_fee": 0.001, "perp_fee": 0.0005, "slippage": 0.0001, "gas_per_transition_usdt": 2, "conversion_per_transition_usdt": 2},
+  "benchmarks": ["Adaptive V1 with its old frozen parameters", "Static fixed-quantity", "Fractal leverage bands", "Aave USDC"],
+  "primary_outcome": "V2 minus passive Aave final NAV in USDT with starting capital of 10000. Successful risk-on result requires positive difference and at least one ETH entry; report cash-only separately.",
+  "btc_test": "The same rules, costs and absolute thresholds on BTCUSDT over the same dates. BTC uses BTC/USD volatility and BTCUSDT funding.",
+  "sensitivity_checks": ["Adverse hourly mark high for a short carried into the hour", "Six hours in transit both ways with no lending interest or market exposure", "Terminal Aave normalized income index comparison"],
+  "priority": "The new ETH test preserves the V2 execution convention. The three sensitivity checks do not choose the published parameters."
+}

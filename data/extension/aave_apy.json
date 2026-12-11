@@ -1,0 +1,432 @@
+[
+  {
+    "timestamp": "2026-10-29T22:01:10.824Z",
+    "tvlUsd": 12675360,
+    "apy": 7.84,
+    "apyBase": 6.66837,
+    "apyReward": 1.17163,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-10-30T23:01:06.029Z",
+    "tvlUsd": 3040369,
+    "apy": 9.18543,
+    "apyBase": 8.03942,
+    "apyReward": 1.14601,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-10-31T23:01:13.383Z",
+    "tvlUsd": 7850062,
+    "apy": 7.66193,
+    "apyBase": 6.64751,
+    "apyReward": 1.01442,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-01T23:01:11.613Z",
+    "tvlUsd": 14270467,
+    "apy": 6.7487,
+    "apyBase": 5.90469,
+    "apyReward": 0.84401,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-02T23:01:32.429Z",
+    "tvlUsd": 15844703,
+    "apy": 6.09058,
+    "apyBase": 5.29917,
+    "apyReward": 0.79141,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-03T23:01:56.719Z",
+    "tvlUsd": 15659083,
+    "apy": 8.2658,
+    "apyBase": 5.44556,
+    "apyReward": 2.82025,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-04T23:01:13.434Z",
+    "tvlUsd": 20154634,
+    "apy": 6.56811,
+    "apyBase": 3.82838,
+    "apyReward": 2.73973,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-05T23:01:07.397Z",
+    "tvlUsd": 20146387,
+    "apy": 6.18913,
+    "apyBase": 3.83836,
+    "apyReward": 2.35078,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-06T23:01:14.082Z",
+    "tvlUsd": 15011478,
+    "apy": 8.11428,
+    "apyBase": 5.85196,
+    "apyReward": 2.26232,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-07T23:01:08.026Z",
+    "tvlUsd": 17310465,
+    "apy": 6.80172,
+    "apyBase": 4.89492,
+    "apyReward": 1.9068,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-08T23:01:04.255Z",
+    "tvlUsd": 17095894,
+    "apy": 6.74059,
+    "apyBase": 4.94149,
+    "apyReward": 1.7991,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-09T23:01:39.182Z",
+    "tvlUsd": 17884593,
+    "apy": 6.28983,
+    "apyBase": 4.61147,
+    "apyReward": 1.67836,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-10T23:01:29.711Z",
+    "tvlUsd": 15609042,
+    "apy": 7.36501,
+    "apyBase": 5.55722,
+    "apyReward": 1.80779,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-11T23:01:31.170Z",
+    "tvlUsd": 17658349,
+    "apy": 4.70555,
+    "apyBase": 4.70555,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-12T23:01:33.317Z",
+    "tvlUsd": 15450639,
+    "apy": 5.61228,
+    "apyBase": 5.61228,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-13T23:01:36.760Z",
+    "tvlUsd": 15429119,
+    "apy": 5.55547,
+    "apyBase": 5.55547,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-14T23:01:11.046Z",
+    "tvlUsd": 17633554,
+    "apy": 4.41847,
+    "apyBase": 4.41847,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-15T23:01:11.136Z",
+    "tvlUsd": 16514468,
+    "apy": 4.88029,
+    "apyBase": 4.88029,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-16T23:01:13.001Z",
+    "tvlUsd": 13732775,
+    "apy": 6.09401,
+    "apyBase": 6.09401,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-17T23:01:12.708Z",
+    "tvlUsd": 14081556,
+    "apy": 5.94978,
+    "apyBase": 5.94978,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-18T23:01:12.757Z",
+    "tvlUsd": 14538025,
+    "apy": 4.19366,
+    "apyBase": 4.19366,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-19T23:01:16.850Z",
+    "tvlUsd": 6838041,
+    "apy": 8.67807,
+    "apyBase": 8.67807,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-20T23:01:21.289Z",
+    "tvlUsd": 12165568,
+    "apy": 5.38904,
+    "apyBase": 5.38904,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-21T23:01:07.513Z",
+    "tvlUsd": 12800162,
+    "apy": 4.97144,
+    "apyBase": 4.97144,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-22T23:01:14.079Z",
+    "tvlUsd": 12746451,
+    "apy": 4.99558,
+    "apyBase": 4.99558,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-23T23:01:13.014Z",
+    "tvlUsd": 13810374,
+    "apy": 4.42225,
+    "apyBase": 4.42225,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-24T23:01:12.436Z",
+    "tvlUsd": 13932477,
+    "apy": 4.32315,
+    "apyBase": 4.32315,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-25T23:01:47.965Z",
+    "tvlUsd": 13913628,
+    "apy": 4.3196,
+    "apyBase": 4.3196,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-26T23:01:03.371Z",
+    "tvlUsd": 14029684,
+    "apy": 4.38372,
+    "apyBase": 4.38372,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-27T23:01:06.982Z",
+    "tvlUsd": 15350425,
+    "apy": 4.10273,
+    "apyBase": 4.10273,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-28T23:01:33.416Z",
+    "tvlUsd": 14593800,
+    "apy": 4.13835,
+    "apyBase": 4.13835,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-29T23:01:08.623Z",
+    "tvlUsd": 14647398,
+    "apy": 4.13614,
+    "apyBase": 4.13614,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-11-30T23:01:37.152Z",
+    "tvlUsd": 14376804,
+    "apy": 4.26432,
+    "apyBase": 4.26432,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-01T23:01:04.149Z",
+    "tvlUsd": 13751166,
+    "apy": 4.62129,
+    "apyBase": 4.62129,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-02T23:01:57.372Z",
+    "tvlUsd": 13970670,
+    "apy": 4.51254,
+    "apyBase": 4.51254,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-03T23:01:43.603Z",
+    "tvlUsd": 16470643,
+    "apy": 4.02629,
+    "apyBase": 4.02629,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-04T23:01:37.081Z",
+    "tvlUsd": 21255971,
+    "apy": 3.77328,
+    "apyBase": 3.77328,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-05T23:02:06.964Z",
+    "tvlUsd": 39868335,
+    "apy": 2.85243,
+    "apyBase": 2.85243,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-06T23:01:38.917Z",
+    "tvlUsd": 34656373,
+    "apy": 3.05241,
+    "apyBase": 3.05241,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-07T23:01:03.435Z",
+    "tvlUsd": 31626626,
+    "apy": 3.17636,
+    "apyBase": 3.17636,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-08T23:01:33.195Z",
+    "tvlUsd": 30371495,
+    "apy": 3.22312,
+    "apyBase": 3.22312,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-09T23:01:03.829Z",
+    "tvlUsd": 31834803,
+    "apy": 3.16321,
+    "apyBase": 3.16321,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  },
+  {
+    "timestamp": "2026-12-10T15:01:05.747Z",
+    "tvlUsd": 30199544,
+    "apy": 3.23455,
+    "apyBase": 3.23455,
+    "apyReward": null,
+    "il7d": null,
+    "apyBase7d": null,
+    "pricePerShare": null
+  }
+]

@@ -37,6 +37,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("expected", type=Path)
     parser.add_argument("replayed", type=Path)
+    parser.add_argument("--extended", action="store_true")
     args = parser.parse_args()
     for name in TABLES:
         expected = pd.read_csv(args.expected / name)
@@ -45,6 +46,19 @@ def main():
                                       obj=name)
     compare_value(read_json(args.expected / "summary.json"),
                   read_json(args.replayed / "summary.json"), "summary")
+    if args.extended:
+        expected_dir = args.expected / "extension"
+        replay_dir = args.replayed / "extension"
+        paths = sorted(path.name for path in expected_dir.iterdir()
+                       if path.name.endswith((".csv", ".csv.gz")))
+        for name in paths:
+            expected = pd.read_csv(expected_dir / name)
+            replayed = pd.read_csv(replay_dir / name)
+            pd.testing.assert_frame_equal(expected, replayed, check_exact=False,
+                                          rtol=1e-7, atol=1e-8, obj=name)
+        compare_value(read_json(expected_dir / "summary.json"),
+                      read_json(replay_dir / "summary.json"), "extension.summary")
+        print(f"Verified {len(paths)} extension tables and the holdout summary")
     print(f"Verified {len(TABLES)} tables and the numerical summary")
 
 

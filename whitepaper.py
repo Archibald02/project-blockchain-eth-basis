@@ -120,13 +120,6 @@ def main():
     m = pd.read_csv(RESULTS / "test_metrics.csv").set_index("strategy")
     cal = pd.read_csv(RESULTS / "calibration.csv").iloc[0]
     s = json.loads((RESULTS / "summary.json").read_text())
-    shocks = pd.read_csv(RESULTS / "scenarios.csv").pivot(
-        index="scenario", columns="strategy", values="net_pnl",
-    )
-    folds = pd.read_csv(RESULTS / "expanding_folds.csv").pivot(
-        index="fold", columns="strategy", values="net_pnl",
-    )
-    cash = pd.read_csv(RESULTS / "cash_control.csv").iloc[0]
     a, st, fr, op, av = (m.loc[key] for key in
                         ("Adaptive", "Static", "Fractal bands", "Opportunity", "Aave V3 USDC"))
 
@@ -142,7 +135,8 @@ def main():
          f"Во второй версии (V2) вход требует, чтобы ожидаемый funding покрыл ставку Aave "
          f"и полный цикл издержек. Такой возможности в исходном тесте не возникло. "
          f"V2 осталась в Aave и заработала <b>{num(op.net_pnl)} USDT</b> с учётом "
-         f"ввода и вывода капитала из гибридного портфеля.")
+         f"ввода и вывода капитала из гибридного портфеля. Повторный тест с 22 ноября "
+         "по 10 декабря подтвердил отсутствие входов и на ETH, и на BTC.")
     heading("Гипотеза и источник дохода")
     para("При положительном funding длинная сторона перпа платит короткой. Покупка "
          "такого же количества ETH на споте нейтрализует общую ETH-дельту в модели, "
@@ -227,7 +221,7 @@ def main():
          "Дополнительно выполнены отдельные прогоны на апреле, мае и июне, каждый "
          "со своей калибровкой только на предыдущих месяцах. V2 добавлена после "
          "исследования V1. Сравнение V2 на той же истории носит исследовательский "
-         "характер, отдельного нового периода пока нет.")
+         "характер. Правила V2 заморожены перед отдельным тестом на данных с 22.11.2026.")
     heading("Проверка расчёта")
     para(f"Операции выполняет fractal-defi 1.4.0. Почасовой журнал PnL независимо "
          f"объясняет NAV разложением на funding, базис, проценты и затраты. "
@@ -263,37 +257,44 @@ def main():
          f"{pct(a.expected_shortfall95_daily, 3)} у V1 и "
          f"{pct(st.expected_shortfall95_daily, 3)} у статической пары.", "small")
 
-    page("Устойчивость и вывод")
-    figure("robustness.png", 152, "Рис. 2. Слева — 14-дневный funding на весь капитал и порог V2. "
-           "Справа — чистый PnL при изменении комиссии и проскальзывания.")
-    selected = [
-        ("Trading costs ×2", "Торговые издержки ×2"),
-        ("Transfer costs ×3", "Переходы ×3"),
-        ("Execution +6 h", "Исполнение через 6 ч"),
-        ("Funding ×0.5", "Funding ×0,5"),
-        ("Funding ×2", "Funding ×2"),
-        ("Aave APY −2 pp", "APY Aave −2 п.п."),
-    ]
-    table(["Сценарий, PnL в USDT", "V1", "Статический", "V2", "Aave"],
-          [(title, *[num(shocks.loc[key, col]) for col in ("Adaptive", "Static", "Opportunity", "Aave V3 USDC")])
-           for key, title in selected], [172, 82, 84, 81, W - 419], padding=3)
-    low, high = s["paired_active_minus_static_ci95_annualized"]
-    para(f"Максимум ожидаемого funding V2 на весь капитал — "
-         f"{pct(s['opportunity_max_annual_funding_on_capital'])} годовых. "
-         f"Минимальный порог входа — {pct(s['opportunity_min_annual_hurdle'])}. "
-         f"При удвоении funding V2 открыла пару, но всё равно уступила пассивному депозиту. "
-         f"Контроль V1 с деньгами вне позиции вместо Aave дал {num(cash.net_pnl)} USDT. "
-         f"При утроении затрат на переходы доходность V1 стала отрицательной.")
-    wins = int((folds.Adaptive > folds.Static).sum())
-    para(f"В дополнительных помесячных окнах V1 обошла статическую пару в {wins} из "
-         f"{len(folds)} месяцев. На основном тесте 95 %-й блочный bootstrap-интервал "
-         f"разницы «V1 минус статический» составил {num(low * 100)}…{num(high * 100)} п.п. "
-         f"годовых при блоке 7 дней. Блоки 3 и 14 дней сохранили знак. "
-         f"Более редкий вход в этой выборке обеспечил меньшую экспозицию к шорту, "
-         f"но сам по себе не создал премии к Aave.", "small")
-    para("Часовой шаг не учитывает внутрисвечную ликвидацию, очередь заявок и задержку "
-         "фактического перевода. Сценарий +6 ч переносит исполнение по тому же сигналу. "
-         "Результаты также зависят от паритета стейблкоинов и доступности вывода.", "small")
+    page("Новая выборка и проверка на BTC")
+    ext = RESULTS / "extension"
+    holdout = pd.read_csv(ext / "holdout_metrics.csv").pivot(
+        index="strategy", columns="symbol", values="net_pnl",
+    )
+    fresh = json.loads((ext / "summary.json").read_text())
+    carry_delay = pd.read_csv(ext / "transfer_delay.csv").set_index(["symbol", "strategy"])
+    stress = pd.read_csv(ext / "intrabar_margin.csv")
+    threshold = pd.read_csv(ext / "break_even.csv").query(
+        "capital_usdt == 10000 and aave_apy == 0.04 and holding_days == 30"
+    ).iloc[0].required_annual_funding
+    para("С 22.11 по 10.12.2026 получено 456 часов и 57 расчётов funding на каждом "
+         "активе. На BTC применены параметры ETH, включая 14-дневное окно и порог σ. "
+         "Результаты ниже считаются со стартовым капиталом 10 000 USDT и без подгонки.")
+    table(["Стратегия", "ETH, USDT", "BTC, USDT"], [
+        (title, num(holdout.loc[key, "ETHUSDT"]), num(holdout.loc[key, "BTCUSDT"]))
+        for key, title in (("Adaptive", "Гибрид V1"), ("Static", "Статический хедж"),
+                           ("Fractal bands", "Fractal"),
+                           ("Opportunity", "V2 · без входов"), ("Aave V3 USDC", "Пассивный Aave"))
+    ], [217, 140, W - 357], padding=3)
+    figure("extension/break_even.png", 155, "Рис. 2. Требуемый funding на номинал шорта в % годовых. "
+           "Слева сетка при APY Aave 4 %. Справа 14-дневные сигналы ETH и BTC и их общий порог.")
+    para(f"При 10 000 USDT, ставке Aave 4 % и горизонте 30 дней порог funding "
+         f"равен <b>{pct(threshold)}</b> годовых на номинал шорта. На 19 днях он ни разу "
+         f"не был достигнут. V2 получила {num(holdout.loc['Opportunity', 'ETHUSDT'])} USDT "
+         f"против {num(holdout.loc['Aave V3 USDC', 'ETHUSDT'])} в Aave. "
+         f"Разница отражает дополнительный перевод и конвертацию на входе и выходе.")
+    para(f"Проверка часов по максимуму mark price дала {stress.breached_hours.sum()} "
+         f"нарушений поддерживающей маржи. При шести часах в пути в каждую сторону "
+         f"V2 получила {num(carry_delay.loc[('ETHUSDT', 'Opportunity'), 'net_pnl'])} USDT. "
+         f"В пути не начисляются проценты и funding. Индекс USDC в Aave, проверенный "
+         f"на {fresh['aave_snapshots']} блоках Base, дал {num(fresh['aave_onchain_pnl'])} USDC "
+         f"пассивному депозиту, на {num(fresh['aave_onchain_minus_model'])} выше модели "
+         f"DeFiLlama.", "small")
+    para("19 дней достаточно, чтобы проверить отказ от сделки в наблюдавшемся режиме. "
+         "Прибыль на периодах устойчиво высокого funding остаётся открытым вопросом. "
+         "Проверка по максимуму mark оценивает маржу при неизвестном порядке событий внутри "
+         "часа. Полные сценарии издержек и помесячные прогоны доступны в репозитории.", "small")
     heading("Источники и воспроизведение")
     para('[1] <link href="https://doi.org/10.3386/w32936">Ackerer et al., Perpetual Futures Pricing.</link> '
          '[2] <link href="https://www.binance.com/en/support/faq/detail/360033525031">Binance Funding Rates.</link> '
@@ -303,6 +304,7 @@ def main():
          '[6] <link href="https://github.com/binance/binance-public-data">Binance Vision.</link> '
          '[7] <link href="https://docs.coingecko.com/reference/coins-id-market-chart">CoinGecko.</link> '
          '[8] Приложенный Aave EDA, снимок Dune. '
+         '[9] <link href="https://github.com/aave-dao/aave-v3-origin/blob/main/src/contracts/protocol/pool/Pool.sol">Aave Pool, normalized income.</link> '
          '<link href="https://github.com/Archibald02/project-blockchain-eth-basis"><b>Код, данные, CSV и журнал.</b></link>',
          "small")
 
